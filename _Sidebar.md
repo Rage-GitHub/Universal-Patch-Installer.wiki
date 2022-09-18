@@ -2,7 +2,11 @@
 
 Find all of the information regarding the Project below.
 
-### [Introductory](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki#welcome-to-universal-patch-installer)
+## Pages
+
+### [Introductory](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki)
+
+- [Credits & Contributions](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki#credits-&-contributions)
 
 ### [Patches](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki/Patches)
 

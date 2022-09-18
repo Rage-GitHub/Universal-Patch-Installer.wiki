@@ -14,3 +14,11 @@ Majestic Mountains + Enhanced Landscapes + Wheels of Lull
 So, to counteract the result of these patches conflicting to fix something in the end, they're combined, edited and tweaked appropriately based on that collection of mods.
 
 The other objective of this is to provide a total patch database that contains various patches for various mods in one place, making it easier to find the patch for a mod or mods you need. This is a collaborative effort and is made up from many authors on the Nexus Mods site.
+
+## Credits & Contributions
+
+Below is a list of those who have contributed to the project, in some form of fashion. These are the people that make up of what UPI is, and offer a great deal of honor for their work.
+
+- *Rage*, Project Leader
+- *CyberDanz*, Contributor
+- *ScreamingLake*, Contributor
