@@ -2,10 +2,14 @@ Below is a comprehensive list of patches available for various mods and mod coll
 
 Patches ***ONLY*** touch what they need so, so as an example, CACO only touches the Ingestible items that Legacy of the Dragonborn touches/adds to work together. This way, it prevents patches from other major mods that effect a similar mod in the patching process to leave the changes from the other patches untouched.
 
----
+## Skyrim Anniversary Edition
 
 ### Complete Alchemy and Cooking Overhaul
-┗ Survival Mode Improved
+
+-
 
 ### Complete Crafting Overhaul Remade
-┗ 
+
+-
+
+## Fallout 4

@@ -1,10 +1,12 @@
 # Table of Contents
 
-Find all of the information regarding the Modlist below.
+Find all of the information regarding the Project below.
 
 ### [Introductory](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki#welcome-to-universal-patch-installer)
 
-### [Patches](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki#patches)
+### [Patches](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki/Patches)
 
-- [Complete Alchemy and Cooking Overhaul](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki#complete-alchemy-and-cooking-overhaul)
-- [Complete Crafting Overhaul Remade](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki#complete-crafting-overhaul-remade)
+- [Skyrim Anniversary Edition](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki/Patches#skyrim-anniversary-edition)
+  - [Complete Alchemy and Cooking Overhaul](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki/Patches#complete-alchemy-and-cooking-overhaul)
+  - [Complete Crafting Overhaul Remade](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki/Patches#complete-crafting-overhaul-remade)
+- [Fallout 4](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki/Patches#fallout-4)
