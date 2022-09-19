@@ -4,11 +4,11 @@ Find all of the information regarding the Project below.
 
 ## Pages
 
-### [Introductory](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki)
+### Introductory
 
 - [Credits & Contributions](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki#credits-&-contributions)
 
-### [Patches](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki/Patches)
+### Patches
 
 - [Skyrim Anniversary Edition](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki/SAE-Patches)
   - [Major Patches](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki/SAE-Patches#major-patches)
