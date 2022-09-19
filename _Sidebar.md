@@ -11,6 +11,6 @@ Find all of the information regarding the Project below.
 ### [Patches](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki/Patches)
 
 - [Skyrim Anniversary Edition](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki/Patches#skyrim-anniversary-edition)
-  - [Complete Alchemy and Cooking Overhaul](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki/Patches#complete-alchemy-and-cooking-overhaul)
-  - [Complete Crafting Overhaul Remade](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki/Patches#complete-crafting-overhaul-remade)
+  - [Major Patches](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki/Patches#major-patches)
+  - [Minor Patches](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki/Patches#minor-patches)
 - [Fallout 4](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki/Patches#fallout-4)
