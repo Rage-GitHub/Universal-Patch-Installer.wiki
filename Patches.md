@@ -6,28 +6,57 @@ Patches ***ONLY*** touch what they need so, so as an example, CACO only touches 
 
 Listed below are the major patches provided within UPI for Skyrim AE. These are the patches requiring multiple conflicts to be patched through or any major mods such as Legacy of the Dragonborn.
 
-> ### Major Patches
+### Major Patches
 
-#### Complete Alchemy and Cooking Overhaul
+<details>
+<summary>Complete Alchemy and Cooking Overhaul</summary>
+
+- Survival Mode Improved
+
+</details>
+<details>
+<summary>Complete Crafting Overhaul Remade</summary>
 
 - 
 
-#### Complete Crafting Overhaul Remade
+</details>
+<details>
+<summary>Ryn's Location Overhauls</summary>
 
--
+- 
 
-> ### Miscellaneous Patches
+</details>
 
-#### Immersive Music
+### Minor Patches
+
+<details>
+<summary>Immersive Music</summary>
 
 - Hun Lovaas
 - Melodies of Civilization
 - Dawnguard Music Overhaul
 
+</details>
+
 ## Fallout 4
 
 Listed below are the major patches provided within UPI for Fallout 4. These are the patches requiring multiple conflicts to be patched through or any major mods such as Damn Apocalypse.
 
-> ### Major Patches
+### Major Patches
 
-> ### Miscellaneous Patches
+<details>
+<summary></summary>
+
+- 
+
+</details>
+
+
+### Miscellaneous Patches
+
+<details>
+<summary></summary>
+
+- 
+
+</details>
