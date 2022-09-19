@@ -1,4 +1,4 @@
-# Welcome to Universal Patch Installer
+# Preamble
 
 Universal Patch Installer is a cohesive, community-collective patch database for various mods throughout the Nexus that seek to fully implement a variety of patches between mods in one, centralized location. The goal is to provide perfect, or near-perfect, harmony between patches that edit and resolve similar issues, such as location edits, stat changes, NPC designs, etc. without having to worry about patching it yourself. Essentially, it's a patch for patches to patch conflicts between patches.
 
