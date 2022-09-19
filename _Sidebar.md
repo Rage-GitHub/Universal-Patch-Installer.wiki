@@ -13,6 +13,6 @@ Find all of the information regarding the Project below.
 - [Skyrim Anniversary Edition](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki/SAE-Patches)
   - [Major Patches](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki/SAE-Patches#major-patches)
   - [Minor Patches](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki/SAE-Patches#minor-patches)
-- [Fallout 4](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki/Patches#fallout-4)
+- [Fallout 4](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki/FO4-Patches)
   - [Major Patches](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki/FO4-Patches#major-patches)
   - [Minor Patches](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki/FO4-Patches#minor-patches)
