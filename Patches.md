@@ -4,12 +4,30 @@ Patches ***ONLY*** touch what they need so, so as an example, CACO only touches 
 
 ## Skyrim Anniversary Edition
 
-### Complete Alchemy and Cooking Overhaul
+Listed below are the major patches provided within UPI for Skyrim AE. These are the patches requiring multiple conflicts to be patched through or any major mods such as Legacy of the Dragonborn.
+
+> ### Major Patches
+
+#### Complete Alchemy and Cooking Overhaul
+
+- 
+
+#### Complete Crafting Overhaul Remade
 
 -
 
-### Complete Crafting Overhaul Remade
+> ### Miscellaneous Patches
 
--
+#### Immersive Music
+
+- Hun Lovaas
+- Melodies of Civilization
+- Dawnguard Music Overhaul
 
 ## Fallout 4
+
+Listed below are the major patches provided within UPI for Fallout 4. These are the patches requiring multiple conflicts to be patched through or any major mods such as Damn Apocalypse.
+
+> ### Major Patches
+
+> ### Miscellaneous Patches
