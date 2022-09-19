@@ -2,9 +2,7 @@ Below is a comprehensive list of patches available for various mods and mod coll
 
 Patches ***ONLY*** touch what they need so, so as an example, Ryn's Fallout 4 patches only touches Locations that another mod affecting a location in Ryn's Fallout 4 touches/adds to work together. This way, it prevents patches from other major mods that effect a similar mod in the patching process to leave the changes from the other patches untouched.
 
----
-
-### Major Patches
+## Major Patches
 
 Listed below are the major patches provided within UPI for Fallout 4. These are the patches requiring multiple conflicts to be patched through or any major mods such as Ryn's Fallout 4.
 
@@ -15,9 +13,7 @@ Listed below are the major patches provided within UPI for Fallout 4. These are 
 
 </details>
 
----
-
-### Minor Patches
+## Minor Patches
 
 <details>
 <summary></summary>
