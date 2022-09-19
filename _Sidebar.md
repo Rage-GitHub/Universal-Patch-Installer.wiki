@@ -6,6 +6,7 @@ Find all of the information regarding the Project below.
 
 ### Introductory
 
+- [Preamble](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki#welcome-to-universal-patch-installer)
 - [Credits & Contributions](https://github.com/Rage-GitHub/Universal-Patch-Installer/wiki#credits-&-contributions)
 
 ### Patches
